@@ -1,0 +1,27 @@
+{
+  "sources": {
+    "bitcoin.parquet": "https://huggingface.co/datasets/Farmaanaa/global_bitcoin_price_daily/resolve/bc3ba721e4690b4abbeeb765af595f72741093d8/bitcoin.parquet",
+    "btc.csv": "https://raw.githubusercontent.com/coinmetrics/data/f1a36afb962731c387bb03982758ab0103063da5/csv/btc.csv"
+  },
+  "raw_rows": [
+    4390,
+    6351
+  ],
+  "duplicate": [
+    0,
+    0
+  ],
+  "missing_dates": [],
+  "missing": {
+    "Open": 0,
+    "High": 0,
+    "Low": 0,
+    "Close": 0,
+    "Volume": 0
+  },
+  "rows": 3065,
+  "start": "2018-01-01",
+  "end": "2026-05-23",
+  "convention": "UTC daily, reported spot USD",
+  "download_utc": "2026-12-28"
+}

@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+*.zip
+*.tmp
+.env*
+.vercel/
+node_modules/
+.streamlit/secrets.toml
+.ipynb_checkpoints/
+.report.html
+.pytest_cache/
+.local/
