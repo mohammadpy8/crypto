@@ -1,0 +1,6 @@
+{
+ "framework": null,
+ "installCommand": "",
+ "buildCommand": "node scripts/web_build.mjs",
+ "outputDirectory": "public"
+}

@@ -1,0 +1,17 @@
+.venv
+.git
+.local
+*.zip
+*.log
+**/__pycache__
+*.env*
+public
+models
+notebooks
+results/screenshots
+results/metrics
+results/predictions
+data/raw
+presentation/*.pptx
+assets/cover.png
+.streamlit

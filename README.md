@@ -1,5 +1,11 @@
 # Cryptocurrency Price and Trend Prediction Using Machine Learning and Pattern Recognition
 
+## Browser demo on Vercel
+
+Import the repository root into Vercel using the Other preset. The checked-in vercel.json runs `node scripts/web_build.mjs` and publishes only `public/`. No Python runtime, API keys or extra packages are required on Vercel. The browser computes validation KNN neighbors from the training set. Other predictions and metrics are exported from the Python run. The original Streamlit app remains available locally.
+
+After retraining, run `python scripts/web_export.py`, then `node scripts/web_build.mjs`. For a local preview use `python -m http.server 8765 --directory public --bind 127.0.0.1` and run `python scripts/test_web.py` in a second terminal. Commit the refreshed web/study.json with the experiment outputs.
+
 Mohammad Seyfollahi, Pattern Recognition. [راهنمای فارسی](README.fa.md)
 
 Extract the entire archive on Windows. Use 64-bit Python 3.12, run setup.bat once online, then run.bat for an offline demo at http://127.0.0.1:8501. The bundled snapshot and trained estimators need no retraining. The app is in Persian. Use Ctrl+C to stop the server. Tested with Python 3.12.16 and scikit-learn 1.7.2.
